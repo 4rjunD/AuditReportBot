@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NexFlow Outreach CSV Row",
+  "type": "object",
+  "required": ["company_name", "github_org"],
+  "properties": {
+    "company_name": { "type": "string", "minLength": 1 },
+    "github_org": { "type": "string", "minLength": 1 },
+    "github_url": { "type": "string" },
+    "contact_name": { "type": "string" },
+    "contact_email": { "type": "string" },
+    "contact_title": { "type": "string" },
+    "insight_1": { "type": "string" },
+    "insight_2": { "type": "string" },
+    "total_contributors": { "type": ["number", "string", "null"] },
+    "total_commits_90d": { "type": ["number", "string", "null"] },
+    "prs_merged_90d": { "type": ["number", "string", "null"] },
+    "avg_pr_open_days": { "type": ["number", "string", "null"] },
+    "stale_prs": { "type": ["number", "string", "null"] },
+    "top_contributor_pct": { "type": ["number", "string", "null"] },
+    "velocity_change_pct": { "type": ["number", "string", "null"] },
+    "repos_active": { "type": ["number", "string", "null"] }
+  }
+}
